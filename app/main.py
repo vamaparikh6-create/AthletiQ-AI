@@ -755,6 +755,18 @@ if page == "Home":
         '</div>'
     )
 
+    st.markdown(
+        """
+        <div style='text-align:center;
+                    margin-top:40px;
+                    color:#777;
+                    font-size:14px;'>
+            AthletiQ AI • Developed by Vama Parikh
+        </div>
+        """,
+        unsafe_allow_html=True
+    )
+
 # =========================================================
 # PLAYER SEARCH
 # =========================================================
