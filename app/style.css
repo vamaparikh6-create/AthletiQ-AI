@@ -1,0 +1,381 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+.stApp {
+    background:
+        radial-gradient(circle at top left, rgba(212, 175, 55, 0.18), transparent 34%),
+        linear-gradient(135deg, #F7F0E5 0%, #EFE3D2 48%, #DDD0BC 100%);
+    color: #2E2A27;
+    font-family: 'Inter', sans-serif;
+}
+
+[data-testid="stSidebar"] {
+    background: #2E2A27;
+    border-right: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+[data-testid="stSidebar"] * {
+    color: #F7F0E5 !important;
+}
+
+.premium-hero {
+    min-height: 420px;
+    border-radius: 38px;
+    padding: 60px;
+    background:
+        linear-gradient(135deg, rgba(46,42,39,0.96), rgba(93,72,52,0.92)),
+        radial-gradient(circle at top right, rgba(212,175,55,0.55), transparent 32%);
+    box-shadow: 0 26px 70px rgba(46, 42, 39, 0.22);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.premium-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(90deg, transparent 48%, rgba(247,240,229,0.15) 50%, transparent 52%);
+    opacity: 0.35;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 760px;
+}
+
+.eyebrow {
+    color: #D4AF37;
+    letter-spacing: 2.5px;
+    font-size: 13px;
+    font-weight: 900;
+    margin-bottom: 14px;
+}
+
+.premium-hero h1 {
+    color: #FFF8EC;
+    font-size: 72px;
+    line-height: 0.98;
+    font-weight: 900;
+    margin: 0;
+}
+
+.hero-subtitle {
+    color: #F4E8D8;
+    font-size: 21px;
+    line-height: 1.55;
+    margin-top: 24px;
+    max-width: 720px;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 34px;
+}
+
+.hero-actions span {
+    padding: 13px 20px;
+    border-radius: 999px;
+    background: rgba(255,248,236,0.12);
+    border: 1px solid rgba(212,175,55,0.45);
+    color: #FFF8EC;
+    font-weight: 800;
+}
+
+.hero-visual {
+    font-size: 135px;
+    opacity: 0.25;
+    transform: rotate(-16deg);
+}
+
+.feature-section {
+    text-align: center;
+    margin-top: 52px;
+    margin-bottom: 18px;
+}
+
+.feature-section h2,
+.featured-section h2 {
+    color: #2E2A27;
+    font-size: 38px;
+    font-weight: 900;
+    margin-bottom: 8px;
+}
+
+.section-subtitle {
+    color: #6C5F4F;
+    font-size: 18px;
+}
+
+.feature-card {
+    background: rgba(255, 248, 236, 0.78);
+    border: 1px solid rgba(46, 42, 39, 0.08);
+    border-radius: 28px;
+    padding: 32px;
+    margin-top: 22px;
+    box-shadow: 0 18px 48px rgba(46, 42, 39, 0.10);
+}
+
+.feature-card h3 {
+    color: #2E2A27;
+    font-size: 25px;
+    font-weight: 900;
+    margin-top: 0;
+}
+
+.feature-card p {
+    color: #5C5348;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.featured-section {
+    margin-top: 55px;
+}
+
+.player-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 22px;
+}
+
+.player-card {
+    background: #2E2A27;
+    color: #FFF8EC;
+    padding: 26px;
+    border-radius: 28px;
+    box-shadow: 0 18px 45px rgba(46,42,39,0.18);
+}
+
+.player-card h3 {
+    color: #D4AF37;
+    font-size: 22px;
+    margin: 0 0 8px 0;
+}
+
+.player-card p {
+    color: #F4E8D8;
+    font-size: 15px;
+    margin: 0;
+}
+
+.quote-section {
+    margin-top: 55px;
+    background: #FFF8EC;
+    border-left: 7px solid #D4AF37;
+    border-radius: 30px;
+    padding: 38px;
+    box-shadow: 0 16px 48px rgba(46,42,39,0.10);
+}
+
+.quote-section h2 {
+    color: #2E2A27;
+    font-size: 31px;
+    line-height: 1.35;
+    margin: 0;
+}
+
+.result-card {
+    background: #2E2A27;
+    padding: 38px;
+    border-radius: 28px;
+    text-align: center;
+    margin-top: 30px;
+    box-shadow: 0 18px 50px rgba(46, 42, 39, 0.24);
+}
+
+.result-card h2 {
+    color: #D4AF37;
+    font-size: 42px;
+    margin: 0;
+}
+
+.result-card p {
+    color: #F7F3EE;
+    font-size: 21px;
+}
+
+.stSlider label {
+    color: #2E2A27 !important;
+    font-weight: 800 !important;
+}
+
+.stButton > button,
+.stDownloadButton > button {
+    background: #2E2A27 !important;
+    color: #FFF8EC !important;
+    border: 1px solid #D4AF37 !important;
+    border-radius: 14px !important;
+    padding: 12px 26px !important;
+    font-weight: 900 !important;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+    background: #D4AF37 !important;
+    color: #2E2A27 !important;
+    border: 1px solid #2E2A27 !important;
+}
+
+h1, h2, h3, p, label {
+    font-family: 'Inter', sans-serif;
+}
+
+
+/* FIX AI INSIGHTS ALERT COLORS ONLY */
+
+div[data-testid="stAlert"] {
+    border-radius: 18px !important;
+    border: 1px solid rgba(46, 42, 39, 0.15) !important;
+    color: #2E2A27 !important;
+    font-weight: 700 !important;
+}
+
+/* Strength boxes */
+div[data-testid="stAlert"]:has(svg[data-testid="stSuccessIcon"]) {
+    background-color: #EFE4C8 !important;
+}
+
+/* Weakness boxes */
+div[data-testid="stAlert"]:has(svg[data-testid="stWarningIcon"]) {
+    background-color: #E9D8B7 !important;
+}
+
+/* Recommendation box */
+div[data-testid="stAlert"]:has(svg[data-testid="stInfoIcon"]) {
+    background-color: #DDD0BC !important;
+}
+
+/* Force readable alert text */
+div[data-testid="stAlert"] * {
+    color: #2E2A27 !important;
+}
+
+/* PLAYER METRICS SECTION */
+
+[data-testid="metric-container"] {
+    background: rgba(255,248,236,0.65) !important;
+    border: 1px solid rgba(46,42,39,0.08) !important;
+    padding: 18px !important;
+    border-radius: 22px !important;
+    box-shadow: 0 10px 24px rgba(46,42,39,0.08) !important;
+}
+
+/* metric title */
+
+[data-testid="metric-container"] label {
+    color: #7A6B58 !important;
+    font-weight: 700 !important;
+    font-size: 15px !important;
+}
+
+/* metric value */
+
+[data-testid="metric-container"] [data-testid="stMetricValue"] {
+    color: #2E2A27 !important;
+    font-weight: 900 !important;
+    font-size: 42px !important;
+}
+
+/* FIX SEARCH LABEL */
+
+section[data-testid="stMain"] [data-testid="stWidgetLabel"] p {
+    color: #2E2A27 !important;
+    font-weight: 800 !important;
+}
+
+
+/* CUSTOM PLAYER METRIC CARDS */
+
+.profile-metric-card {
+    background: #FFF8EC;
+    border: 1px solid rgba(46, 42, 39, 0.12);
+    border-radius: 22px;
+    padding: 22px 24px;
+    box-shadow: 0 12px 30px rgba(46, 42, 39, 0.10);
+    margin-top: 14px;
+    margin-bottom: 20px;
+}
+
+.profile-metric-card p {
+    color: #7A6B58 !important;
+    font-size: 14px;
+    font-weight: 800;
+    margin: 0 0 8px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+.profile-metric-card h2 {
+    color: #2E2A27 !important;
+    font-size: 38px;
+    font-weight: 900;
+    margin: 0;
+}
+
+/* RADIO BUTTON TEXT COLOR */
+
+.stRadio label {
+    color: #1a1a1a !important;
+    font-weight: 600 !important;
+    font-size: 18px !important;
+}
+
+/* RADIO BUTTON CIRCLE */
+
+.stRadio div[role="radiogroup"] > label {
+    background: rgba(255,255,255,0.5);
+    padding: 10px 18px;
+    border-radius: 14px;
+    border: 1px solid #d4b04c;
+    margin-right: 10px;
+}
+
+/* SELECTED RADIO OPTION */
+
+.stRadio input:checked + div {
+    color: #d4b04c !important;
+    font-weight: 700 !important;
+}
+
+/* DARKER RADIO BUTTON TEXT */
+
+.stRadio label {
+    color: #1f1f1f !important;
+}
+
+/* RADIO BUTTON TEXT COLOR FIX */
+
+.stRadio div[role="radiogroup"] label p {
+    color: #1f1f1f !important;
+    font-weight: 600 !important;
+}
+
+/* SIDEBAR NAVIGATION CLEAN FIX */
+
+section[data-testid="stSidebar"] .stRadio div[role="radiogroup"] label {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 8px 0px !important;
+}
+
+/* SIDEBAR TEXT COLOR */
+
+section[data-testid="stSidebar"] .stRadio div[role="radiogroup"] label p {
+    color: white !important;
+    font-weight: 500 !important;
+    font-size: 18px !important;
+}
+
+/* REMOVE HOVER BOXES */
+
+section[data-testid="stSidebar"] .stRadio div[role="radiogroup"] label:hover {
+    background: transparent !important;
+}
